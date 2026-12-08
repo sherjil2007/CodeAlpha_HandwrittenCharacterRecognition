@@ -1,0 +1,32 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Large dataset files (EMNIST is ~560 MB; MNIST is cached by Keras outside the project)
+data/emnist/
+*.zip
+*.gz
+*.idx3-ubyte
+*.idx1-ubyte
+
+# Temporary files and training checkpoints
+tmp/
+temp/
+*.tmp
+checkpoints/
+*.ckpt
+*.weights.h5
+
+# Secrets and OS/editor files
+.env
+*.key
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
