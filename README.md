@@ -159,4 +159,4 @@ Word and sentence recognition (CRNN + CTC), character segmentation, multiple lan
 
 ## Author
 
-*Your name* - CodeAlpha Machine Learning Intern
+*Syed Sherjil Shah* - CodeAlpha Machine Learning Intern
